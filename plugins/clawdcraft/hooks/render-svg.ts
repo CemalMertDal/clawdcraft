@@ -215,7 +215,7 @@ export function renderSvg(scene: Scene, now: number, opts: SvgOptions): string {
   }
 
   return (
-    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W * opts.scale}" height="${H * opts.scale}" shape-rendering="crispEdges">` +
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W * opts.scale}" height="${H * opts.scale}" preserveAspectRatio="xMidYMax slice" shape-rendering="crispEdges">` +
     `<defs>${defs.join('')}</defs><style>${css.join('')}</style>` +
     `<rect width="${W}" height="${H}" fill="url(#${ns}sky)"/>${body.join('')}</svg>`
   )
