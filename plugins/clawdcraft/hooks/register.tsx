@@ -352,7 +352,6 @@ function svgProps(w: WorldState, now: number, columns: number, isBand: boolean) 
     alt: describe(w, now),
     width: W * SVG_SCALE,
     height: H * SVG_SCALE,
-    isInteractive: true as const,
   }
 }
 
