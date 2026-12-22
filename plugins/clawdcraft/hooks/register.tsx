@@ -401,6 +401,7 @@ const HELP = [
   '  /mc stats    the journey so far and advancements',
   '  /mc demo     play every animation in turn',
   '  /mc new      start a new world from a new seed',
+  '  /mc help     list these commands',
 ].join('\n')
 
 const C = (kind: ActivityKind, success?: Classified['success'], tag?: Classified['tag']): Classified => ({
@@ -498,8 +499,8 @@ export const register: Register = on => {
     try {
       await $.command.register({
         name: 'mc',
-        description: "ClawdCraft: Claude's Minecraft world (band, pane, hide, stats, demo)",
-        argumentHint: '[band|pane|hide|stats|demo|new]',
+        description: "ClawdCraft: Claude's Minecraft world (band, pane, hide, stats, demo, new, help)",
+        argumentHint: '[band|pane|hide|stats|demo|new|help]',
       })
     } catch (err) {
       debug(err)
